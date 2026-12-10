@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://changgi.github.io/vigilbook/sitemap.xml

@@ -1,0 +1,16 @@
+{
+  "name": "vigilbook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vigilbook — 법정감염병 신고·역학조사 대장의 1급 즉시·2·3급 24시간·4급 7일 신고, 선구두신고, 접수·상급 보고·명부, 역학조사, 격리, 표본감시·보존을 여덟 신호로 점검하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "NODE_OPTIONS=\"--require ./scripts/local-dns.cjs\" vitest run --pool=forks",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}

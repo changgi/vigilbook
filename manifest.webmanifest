@@ -1,0 +1,14 @@
+{
+  "name": "Vigilbook — 법정감염병 신고·역학조사 대장",
+  "short_name": "Vigilbook",
+  "description": "법정감염병 신고 대장의 급별 신고 기한·선구두신고·접수·상급 보고·역학조사·격리·보존을 여덟 신호로 점검하는 정적 도구.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef1f1",
+  "theme_color": "#1f4657",
+  "lang": "ko",
+  "icons": [
+    {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
